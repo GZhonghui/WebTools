@@ -19,6 +19,7 @@
     "jsonc-parser": "^3.3.1",
     "pdf-lib": "^1.17.1",
     "pdfjs-dist": "^5.0.375",
+    "pinyin-pro": "^3.29.5",
     "prism-code-editor": "^5.4.0",
     "qrcode": "^1.5.4",
     "vue": "^3.5.13",

@@ -27,6 +27,7 @@ import Text from './Text.vue'
 import TextWordCount from './text/WordCount.vue'
 import TextJsonCheck from './text/JsonCheck.vue'
 import TextLineBreak from './text/LineBreak.vue'
+import TextPinyin from './text/Pinyin.vue'
 
 import Game from './Game.vue'
 import GameEldenRing from './game/EldenRing.vue'
@@ -96,6 +97,7 @@ const routes = [
       { path: 'word-count', component: TextWordCount },
       { path: 'json-check', component: TextJsonCheck },
       { path: 'line-break', component: TextLineBreak },
+      { path: 'pinyin', component: TextPinyin },
     ]
   },
   {
