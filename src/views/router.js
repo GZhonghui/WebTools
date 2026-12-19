@@ -44,6 +44,7 @@ import Time from './Time.vue'
 import TimeTimezone from './time/Timezone.vue'
 import TimePomodoro from './time/Pomodoro.vue'
 import TimeAge from './time/Age.vue'
+import TimeCalc from './time/Calc.vue'
 
 // 配置路由
 const routes = [
@@ -126,6 +127,7 @@ const routes = [
       { path: 'timezone', component: TimeTimezone },
       { path: 'pomodoro', component: TimePomodoro },
       { path: 'age', component: TimeAge },
+      { path: 'calc', component: TimeCalc },
     ]
   }
 ]
